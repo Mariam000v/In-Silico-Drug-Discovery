@@ -1,5 +1,7 @@
 # In Silico Drug Discovery
 
+## In silico investigation of therapeutic targets for potential treatment of pneumonia caused by *Pseudomonas aeruginosa*
+
 *Structural Bioinformatics and Drug Discovery · Nile University · Spring 2025 · Group project*
 
 **How did predicted ligand binding differ across three protein targets investigated in the context of pneumonia caused by *Pseudomonas aeruginosa*?**
