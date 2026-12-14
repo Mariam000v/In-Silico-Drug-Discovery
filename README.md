@@ -4,9 +4,11 @@
 
 *Structural Bioinformatics and Drug Discovery · Nile University · Spring 2025 · Group project*
 
-**How did predicted ligand binding differ across three protein targets investigated in the context of pneumonia caused by *Pseudomonas aeruginosa*?**
+## Abstract
 
-The project team selected **LasB, PhzA1 and MexL** through a literature review. The teaching team supplied a library of **89 ligands** for comparison across the three proteins.
+Antibiotic resistance complicates the treatment of pneumonia caused by *Pseudomonas aeruginosa*. This study compared predicted ligand binding across three proteins selected by the project team through a literature review, namely LasB, PhzA1 and MexL. Experimental structures were available for LasB and MexL, while PhzA1 was modeled using SWISS-MODEL. A library of 89 ligands provided by the teaching team was screened using AutoDock Vina. The five highest-ranked ligands for each protein were examined using PyMOL and PLIP.
+
+A different ligand ranked first for each protein. Among the five leading candidates, docking scores varied least for LasB and most for PhzA1. These findings support further evaluation of the shortlisted compounds. Experimental studies would be needed to establish whether they inhibit the proteins or have antibacterial activity.
 
 ## Protein structures
 
