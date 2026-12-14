@@ -4,6 +4,8 @@
 
 *Structural Bioinformatics and Drug Discovery · Nile University · Spring 2025 · Group project*
 
+[Illustrated report (PDF)](docs/Report.pdf) · [Presentation (PDF)](docs/Presentation.pdf) · [Score table](analysis/scores.csv) · [Python summary](analysis/summarize_scores.py)
+
 ## Abstract
 
 Antibiotic resistance complicates the treatment of pneumonia caused by *Pseudomonas aeruginosa*. This study compared predicted ligand binding across three proteins selected by the project team through a literature review, namely LasB, PhzA1 and MexL. Experimental structures were available for LasB and MexL, while PhzA1 was modeled using SWISS-MODEL. A library of 89 ligands provided by the teaching team was screened using AutoDock Vina. The five highest-ranked ligands for each protein were examined using PyMOL and PLIP.
@@ -45,3 +47,13 @@ The ranges below cover the five shortlisted ligands for each protein. More negat
 ## Conclusion
 
 A different ligand ranked first for each protein. The five shortlisted scores were most closely grouped for LasB and most widely spread for PhzA1. Differences in the protein structures, including the use of a homology model for PhzA1, limit direct comparisons across targets. The scores alone cannot establish protein inhibition or effectiveness against pneumonia.
+
+## Project materials
+
+The report and slides are condensed editions adapted from the group submission. The PyMOL panels retain their original order because the source caption repeats a target label.
+
+The [score table](analysis/scores.csv) contains the five shortlisted values per protein from Table 1, without compound identifiers. The Python summary was added during portfolio preparation. It calculates the minimum, median, maximum and span from the saved values. No new docking was performed.
+
+```bash
+python3 analysis/summarize_scores.py
+```
